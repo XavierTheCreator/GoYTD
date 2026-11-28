@@ -1,0 +1,13 @@
+@layer theme, base, radix, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/preflight.css" layer(base);
+@import "@radix-ui/themes/styles.css" layer(radix);
+@import "tailwindcss/utilities.css" layer(utilities);
+
+html, body, #root { height: 100%; }
+body { margin: 0; overflow: hidden; user-select: none; -webkit-user-select: none; }
+input { user-select: text; -webkit-user-select: text; }
+.radix-themes { height: 100%; }
+
+@keyframes toast-in { from { transform: translateX(calc(100% + 16px)); opacity: 0 } to { transform: translateX(0); opacity: 1 } }
+@keyframes toast-out { from { opacity: 1 } to { opacity: 0; transform: translateX(calc(100% + 16px)) } }
